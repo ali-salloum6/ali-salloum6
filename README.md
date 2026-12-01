@@ -17,7 +17,7 @@ Most of my work is in private client repositories, so here is a summary.
 
 ## More
 
-- Site and case studies: [alisalloum.tech](https://www.alisalloum.tech)
+- Site and case studies: [alisalloum.com](https://www.alisalloum.com)
 - MSc in Artificial Intelligence at Innopolis University. Second author of a [KES 2024 paper](https://doi.org/10.1016/j.procs.2024.09.311) on QBoost.
 
 I build with AI coding agents: I design the work, set the rules, review the code and run it in production.

@@ -5,7 +5,7 @@ Most of my work is in private client repositories, so here is a summary. The ful
 ## Selected work
 
 - **An AI agent platform I designed and built alone** (Axioma, since November 2026, on staging). One TypeScript and PostgreSQL service runs every client's AI agents, with an admin app, a chat widget, roles, usage billing, tracing and MCP. A new agent needs only a website's address, and a test on every API route checks that one client can't reach another's data. It does the previous platform's work in a tenth of the code, passes more of its quality tests and answers a third faster. [Try the demo](https://ai.axia-platform.com/demo/?lang=en) in English, Arabic or Russian.
-- **Broker platforms for Vesper and SENSE** (Axioma's clients, since May 2026). I'm the sole backend developer, in Go, of the broker apps of two real-estate developers. Each backend has over 1,100 automated tests. Four submits at the same moment make one lead in the CRM, and the second CRM was connected in two days.
+- **Broker platforms for Vesper and SENSE** (Axioma's clients, since May 2026). I'm the sole backend developer, in Go, of the broker apps of two real-estate developers. Four submits at the same moment make one lead in the CRM, and the second CRM was connected in two days.
 - **AI agents on brands' websites** (LUUK AI, tech lead, 2025 to 2026). I built tests that run the real agent three times on each question and pass only if all three answers are right. With them I rewrote the agent: a third fewer model calls, and the slowest answers went from 12.9 to 7.0 seconds.
 - **GPU inference** (LUUK AI, 2026). I took a face-photo analysis API from one GPU server to four before a partner's launch: from 55–68 to 393 analyses a minute.
 

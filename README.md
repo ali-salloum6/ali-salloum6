@@ -1,23 +1,22 @@
-I'm an AI and backend engineer. I build AI agents that answer from a company's own data, connect them to CRMs and messengers, and test them before they ship. I work in Python, Go and TypeScript, and have built software since 2021.
+I'm an AI engineer. I design and ship multi-tenant agent platforms end to end: backend, admin app, chat widget, evaluation and CI/CD. I work in TypeScript, Python and Go, remotely, and I speak English, Arabic and Russian.
 
-Most of my work is in private client repositories, so here is a summary.
+Most of my work is in private client repositories, so here is a summary. The full stories are on [alisalloum.com](https://www.alisalloum.com).
 
 ## Selected work
 
-- **AI agents for business websites** (LUUK, tech lead, 2025–2026). A multi-tenant platform where each partner's agent answers from its own catalogue and documents. I built its test suite on frozen production data: a test passes only if 3 of 3 live-model runs pass (386 tests). With the suite in place I rewrote the agent loop. Empty answers fell from 9–13% to 0.2–0.5%, and model calls per answer from 2.9 to 1.9.
-- **The chat widget** that puts these agents on websites and in apps, in English, Russian, Arabic and Hebrew. [Live demo](https://ai.axia-platform.com/demo/).
-- **Broker platforms for Vesper and SENSE** (Axioma, 2026). The Go backend behind a mobile app and Telegram mini-apps for two real-estate developers. Each backend has about 1,000 tests, and its CRM sync turns 4 simultaneous submits into exactly one lead.
-- **GPU scale-out** (2026). I took a face-photo analysis API from 1 to 4 GPU servers before a launch: from 55–68 to 393 analyses a minute, with 1,999 of 2,000 requests OK at 100 concurrent clients.
+- **An AI agent platform I designed and built alone** (Axioma, since November 2026, on staging). One TypeScript and PostgreSQL service runs every client's AI agents, with an admin app, a chat widget, roles, usage billing, tracing and MCP. A new agent needs only a website's address, and a test on every API route checks that one client can't reach another's data. It does the previous platform's work in a tenth of the code, passes more of its quality tests and answers a third faster. [Try the demo](https://ai.axia-platform.com/demo/?lang=en) in English, Arabic or Russian.
+- **Broker platforms for Vesper and SENSE** (Axioma's clients, since May 2026). I'm the sole backend developer, in Go, of the broker apps of two real-estate developers. Each backend has over 1,100 automated tests. Four submits at the same moment make one lead in the CRM, and the second CRM was connected in two days.
+- **AI agents on brands' websites** (LUUK AI, tech lead, 2025 to 2026). I built tests that run the real agent three times on each question and pass only if all three answers are right. With them I rewrote the agent: a third fewer model calls, and the slowest answers went from 12.9 to 7.0 seconds.
+- **GPU inference** (LUUK AI, 2026). I took a face-photo analysis API from one GPU server to four before a partner's launch: from 55–68 to 393 analyses a minute.
 
 ## Public code
 
-- [agent-coach](https://github.com/ali-salloum6/agent-coach): Telegram coaching bots with long-term memory. Code keeps a memory edit only if its quote is in the message it cites. I use it daily.
-- [odoo-19-ports](https://github.com/ali-salloum6/odoo-19-ports): open-source Odoo modules ported from version 18 to 19, with each module's tests passing on the official Odoo 19 image.
-- [orgs-directory](https://github.com/ali-salloum6/orgs-directory): a FastAPI and PostgreSQL API with geo-radius search, migrations, API-key auth and tests.
+- [agent-coach](https://github.com/ali-salloum6/agent-coach): Telegram coaching bots that remember only what was really said. Code finds each memory's quote in the chat, and a second model call checks that it says so.
+- [odoo-19-ports](https://github.com/ali-salloum6/odoo-19-ports): open-source Odoo modules ported from version 18 to 19, with their tests passing in CI.
+- [zoo-honeypot](https://github.com/ali-salloum6/zoo-honeypot): a fake SSH server whose visitors Claude describes as wildlife. Attackers write the log, so the model gets no tools and its reply is checked before it's published.
 
 ## More
 
-- Site and case studies: [alisalloum.com](https://www.alisalloum.com)
-- MSc in Artificial Intelligence at Innopolis University. Second author of a [KES 2024 paper](https://doi.org/10.1016/j.procs.2024.09.311) on QBoost.
+MSc in Artificial Intelligence from Innopolis University, and second author of a [KES 2024 paper](https://doi.org/10.1016/j.procs.2024.09.311) on QBoost.
 
-I build with AI coding agents: I design the work, set the rules, review the code and run it in production.
+I build with Claude Code and Cursor: I design the work, set the rules, review the code and run it in production.

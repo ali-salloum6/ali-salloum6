@@ -17,6 +17,6 @@ Most of my work is in private client repositories, so here is a summary. The ful
 
 ## More
 
-MSc in Artificial Intelligence from Innopolis University, and second author of a [KES 2024 paper](https://doi.org/10.1016/j.procs.2024.09.311) on QBoost.
+An MSc in Artificial Intelligence in progress at Innopolis University, and second author of a [KES 2024 paper](https://doi.org/10.1016/j.procs.2024.09.311) on QBoost.
 
 I build with Claude Code and Cursor: I design the work, set the rules, review the code and run it in production.
